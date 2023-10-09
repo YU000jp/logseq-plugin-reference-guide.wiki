@@ -1,0 +1,12 @@
+- Enable the block children length: boolean
+  - `true` default
+  - `false`
+- Enable the block children byte length: boolean
+  - `true` default
+  - `false`
+- Enable the block children line length: boolean
+  - `true` default
+  - `false`
+- Enable the parent page name: boolean
+  - `true` default
+  - `false`
